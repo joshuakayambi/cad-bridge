@@ -1,0 +1,13 @@
+{
+    "autodeskProduct": "Fusion",
+    "type": "addin",
+    "id": "6f1c2d3e-9a7b-4c5d-8e1f-cadb71d9e001",
+    "author": "CAD Bridge",
+    "description": {
+        "": "Lets CAD Bridge (Claude) build parts in Fusion through a local-only connection."
+    },
+    "version": "1.0.0",
+    "runOnStartup": true,
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}

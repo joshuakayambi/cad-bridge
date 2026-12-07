@@ -1,0 +1,32 @@
+{
+  "_note": "Generic component classes with typical values (about +/-20%). For real builds, add your exact parts from their datasheets.",
+  "motors": {
+    "1404-3800KV": {"use": "3 in toothpick / cinewhoop, 4S", "kv": 3800, "rm_ohm": 0.20, "i0_a": 0.6, "weight_g": 9, "max_a": 15},
+    "2004-1700KV": {"use": "4-5 in long range, 6S", "kv": 1700, "rm_ohm": 0.16, "i0_a": 0.5, "weight_g": 22, "max_a": 25},
+    "2207-1950KV": {"use": "5 in freestyle / racing, 6S", "kv": 1950, "rm_ohm": 0.075, "i0_a": 1.2, "weight_g": 32, "max_a": 45},
+    "2306-2450KV": {"use": "5 in freestyle, 4S", "kv": 2450, "rm_ohm": 0.065, "i0_a": 1.3, "weight_g": 32, "max_a": 45},
+    "2806.5-1300KV": {"use": "7 in long range, 6S", "kv": 1300, "rm_ohm": 0.075, "i0_a": 0.9, "weight_g": 52, "max_a": 40},
+    "2212-920KV": {"use": "F450-class 10 in, 3-4S", "kv": 920, "rm_ohm": 0.12, "i0_a": 0.5, "weight_g": 56, "max_a": 20},
+    "3508-700KV": {"use": "12-13 in heavy lift, 4-6S", "kv": 700, "rm_ohm": 0.10, "i0_a": 0.5, "weight_g": 82, "max_a": 25},
+    "4114-400KV": {"use": "15 in heavy lift / survey, 6S", "kv": 400, "rm_ohm": 0.12, "i0_a": 0.4, "weight_g": 145, "max_a": 30}
+  },
+  "props": {
+    "3x3x3": {"diameter_in": 3, "pitch_in": 3, "blades": 3, "weight_g": 2},
+    "5x4.3x3": {"diameter_in": 5, "pitch_in": 4.3, "blades": 3, "weight_g": 4.5},
+    "5.1x4.6x3": {"diameter_in": 5.1, "pitch_in": 4.6, "blades": 3, "weight_g": 4.5},
+    "7x3.5x2": {"diameter_in": 7, "pitch_in": 3.5, "blades": 2, "weight_g": 6},
+    "10x4.5x2": {"diameter_in": 10, "pitch_in": 4.5, "blades": 2, "weight_g": 12},
+    "12x4x2": {"diameter_in": 12, "pitch_in": 4, "blades": 2, "weight_g": 18},
+    "15x5x2": {"diameter_in": 15, "pitch_in": 5, "blades": 2, "weight_g": 28}
+  },
+  "batteries": {
+    "4S-650": {"cells": 4, "mah": 650, "weight_g": 80, "c_rating": 80, "ir_mohm_per_cell": 9},
+    "3S-2200": {"cells": 3, "mah": 2200, "weight_g": 185, "c_rating": 30, "ir_mohm_per_cell": 6},
+    "4S-1500": {"cells": 4, "mah": 1500, "weight_g": 180, "c_rating": 100, "ir_mohm_per_cell": 4},
+    "6S-1100": {"cells": 6, "mah": 1100, "weight_g": 180, "c_rating": 120, "ir_mohm_per_cell": 4},
+    "6S-1300": {"cells": 6, "mah": 1300, "weight_g": 210, "c_rating": 120, "ir_mohm_per_cell": 4},
+    "6S-4000-liion": {"cells": 6, "mah": 4000, "weight_g": 450, "c_rating": 10, "ir_mohm_per_cell": 20},
+    "4S-5000": {"cells": 4, "mah": 5000, "weight_g": 500, "c_rating": 50, "ir_mohm_per_cell": 3},
+    "6S-10000": {"cells": 6, "mah": 10000, "weight_g": 1300, "c_rating": 25, "ir_mohm_per_cell": 2.5}
+  }
+}
